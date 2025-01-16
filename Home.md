@@ -11,4 +11,6 @@ Frontend:
 * Interface - React, Typescript
 * Style - CSS
 
+Other:
 * Logging - Elastic
+* Version Control - Git
