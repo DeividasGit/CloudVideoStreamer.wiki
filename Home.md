@@ -1,0 +1,11 @@
+Welcome to the CloudVideoStreamer wiki!
+
+# Architecture Overview
+
+Backend:
+API - ASP.NET Core, C#
+ORM - Entity Framework Core
+Database - MSSQL Server
+
+Frontend:
+ - React, Typescript, CSS, HTML
