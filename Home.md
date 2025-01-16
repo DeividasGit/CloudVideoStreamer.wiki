@@ -14,3 +14,6 @@ Frontend:
 Other:
 * Logging - Elastic
 * Version Control - Git
+
+# Branching Strategy
+* Use branches (e.g., main, feature/feature-name, bugfix/bug-name) to isolate work and avoid conflicts.
