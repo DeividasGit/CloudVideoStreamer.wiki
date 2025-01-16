@@ -17,3 +17,6 @@ Other:
 
 # Branching Strategy
 * Use branches (e.g., main, feature/feature-name, bugfix/bug-name) to isolate work and avoid conflicts.
+
+# Unit Testing
+* Write tests for your business logic using testing libraries (NUnit).
