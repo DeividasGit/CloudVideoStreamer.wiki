@@ -20,3 +20,7 @@ Other:
 
 # Unit Testing
 * Write tests for your business logic using testing libraries (NUnit).
+
+# Developer journal
+* Maintain a developer journal to track decisions, challenges, and lessons learned.
+* link - https://docs.google.com/document/d/13fWi6_lkmsRufFKwaRweYautaGnGXr3h3h8Xpm3Rp7o/edit?usp=sharing
