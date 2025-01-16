@@ -5,7 +5,7 @@ Welcome to the CloudVideoStreamer wiki!
 Backend:
 * API - ASP.NET Core, C#
 * ORM - Entity Framework Core
-* Database - MSSQL Server
+* Database - MS SQL Server
 
 Frontend:
 * Interface - React, Typescript
